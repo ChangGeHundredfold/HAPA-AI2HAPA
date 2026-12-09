@@ -1,0 +1,698 @@
+{
+  "sparse": {
+    "datasets": {
+      "e2006tfidf": {
+        "filename": "E2006_5000_10000.mat",
+        "variable": "x",
+        "sha256": "0fa60f912fa1e829033bf83c7fda56422d555e1ec52987a621835933a584cfdd"
+      },
+      "news20": {
+        "filename": "news20.mat",
+        "variable": "x",
+        "sha256": "7c9a1018c69eec4ada26ddb03eb9ddbfc00b6334f41084a0b0d550d050cff90e"
+      },
+      "sector": {
+        "filename": "sector_train.mat",
+        "variable": "x",
+        "sha256": "a7d7c0704bca942124423ee0effaec22a5228326e7cef2beffb012a9628961c9"
+      },
+      "TDT2": {
+        "filename": "TDT2.mat",
+        "variable": "fea",
+        "sha256": "a28844f8bf18076838ede0d7554c8c2476d6b6d1c7eb57558e7288e10d16fde9"
+      }
+    },
+    "source_archive_url": "https://yuangzh.github.io/files/2023_icml_fractioanl_cd_code.zip",
+    "sizes": [
+      [
+        1000,
+        1024
+      ],
+      [
+        1000,
+        2048
+      ],
+      [
+        1024,
+        1000
+      ],
+      [
+        2048,
+        1000
+      ]
+    ],
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "k": 100,
+    "noise_level": 0.1,
+    "vartheta": 4.0,
+    "gamma_numerator": 0.1,
+    "initialization_scale": 0.1,
+    "methods": {
+      "enhanced_epsa": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "tau": "1/Lf",
+        "epsilon_active": 1e-08,
+        "beta_weak": 0.0,
+        "mu_n": 0.0,
+        "kappa_n": 0.0,
+        "stream_active_branches": true,
+        "max_active_branches": 4096
+      },
+      "pgsa_be": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "alpha": "1/Lf",
+        "beta_pg": 0.5,
+        "eps_pg": 0.001
+      },
+      "hapa": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "stationarity": {
+          "epsilon": 1e-16,
+          "epsilon0": 1e-08,
+          "eta": 1e-08,
+          "decay": 2.0
+        },
+        "stationarity_epsilon": 1e-16,
+        "initial_stationarity_epsilon": 1e-08,
+        "force_full_scan": false,
+        "tau_factor": 1.0
+      },
+      "ai2hapa": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "stationarity": {
+          "epsilon": 1e-16,
+          "epsilon0": 1e-08,
+          "eta": 1e-08,
+          "decay": 2.0
+        },
+        "stationarity_epsilon": 1e-16,
+        "initial_stationarity_epsilon": 1e-08,
+        "force_full_scan": false,
+        "tau_min_factor": 0.375,
+        "gamma_tau": 1.5,
+        "beta_bar": 0.6,
+        "c": 0.0,
+        "sigma": 0.0,
+        "max_curvature_trials": 50,
+        "max_beta_reductions": 50,
+        "known_lipschitz_f": "Lf"
+      },
+      "dpa": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "inner_iter": 15,
+        "lipschitz": "2*Lf"
+      },
+      "no_inertia": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "stationarity": {
+          "epsilon": 1e-16,
+          "epsilon0": 1e-08,
+          "eta": 1e-08,
+          "decay": 2.0
+        },
+        "stationarity_epsilon": 1e-16,
+        "initial_stationarity_epsilon": 1e-08,
+        "force_full_scan": false,
+        "tau_min_factor": 0.375,
+        "gamma_tau": 1.5,
+        "beta_bar": 0.0,
+        "c": 0.0,
+        "sigma": 0.0,
+        "max_curvature_trials": 50,
+        "max_beta_reductions": 50,
+        "known_lipschitz_f": "Lf"
+      },
+      "pcd": {
+        "max_iter": 9223372036854775807,
+        "time_limit_sec": 100.0,
+        "epsilon": 1e-12,
+        "window_v": 500,
+        "denom_tol": 1e-14,
+        "enable_window_stopping": true,
+        "rel_step_tol": 0.0,
+        "diagnostic_history": false,
+        "oracle_journal_path": null,
+        "coordinate_rule": "cyclic",
+        "theta": 0.0001,
+        "window_per_sweep": false
+      },
+      "adaptive": {
+        "beta": 1.0,
+        "chi": 1.1,
+        "q": 0.999,
+        "gamma0": 10.0,
+        "epsilon": 0.1,
+        "mu": 0.1,
+        "eta": 4.0,
+        "c": 0.0001,
+        "T": 1,
+        "ell": 100,
+        "t": 250,
+        "max_iter": 9223372036854775807,
+        "time_limit": 100.0,
+        "step_tol": 0.0,
+        "stop_rule": "objective_window",
+        "window_measure": "relative",
+        "window_q": 500,
+        "window_tol": 1e-12,
+        "delta_carry_policy": "literal",
+        "delta0": null,
+        "x0": null,
+        "u0": null,
+        "record_iterates": false,
+        "trace_stride": 1000
+      }
+    },
+    "tables": {
+      "1": [
+        "dpa",
+        "pgsa_be",
+        "enhanced_epsa",
+        "pcd",
+        "hapa",
+        "ai2hapa",
+        "adaptive"
+      ],
+      "2": [
+        "ai2hapa",
+        "no_inertia"
+      ]
+    }
+  },
+  "sharpe": {
+    "sizes": [
+      [
+        100,
+        5,
+        20
+      ],
+      [
+        100,
+        20,
+        5
+      ],
+      [
+        100,
+        20,
+        20
+      ],
+      [
+        400,
+        20,
+        10
+      ],
+      [
+        400,
+        10,
+        20
+      ],
+      [
+        400,
+        20,
+        20
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "residual_absolute_error": 1e-11,
+    "tables": {
+      "3": {
+        "groups": [
+          {
+            "backend": "dpa",
+            "order": [
+              "dpa",
+              "pgsa_be",
+              "enhanced_epsa",
+              "hapa",
+              "ai2hapa",
+              "ai2hapa_no_momentum",
+              "ai2hapa_fixed_gap"
+            ],
+            "methods": [
+              {
+                "method": "dpa",
+                "original_method": "dpa",
+                "algorithm": "dpa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 0.3,
+                  "gamma_tau": 2.0,
+                  "beta": 0.9,
+                  "c": 0.5,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "mosek_lp",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              }
+            ]
+          },
+          {
+            "backend": "baselines",
+            "order": [
+              "pgsa_be",
+              "enhanced_epsa",
+              "hapa",
+              "ai2hapa",
+              "ai2hapa_no_momentum",
+              "ai2hapa_fixed_gap"
+            ],
+            "methods": [
+              {
+                "method": "pgsa_be",
+                "original_method": "pgsa_be",
+                "algorithm": "pgsa_be",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 0.3,
+                  "gamma_tau": 2.0,
+                  "beta": 0.9,
+                  "c": 0.5,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              },
+              {
+                "method": "enhanced_epsa",
+                "original_method": "enhanced_epsa",
+                "algorithm": "enhanced_epsa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 0.3,
+                  "gamma_tau": 2.0,
+                  "beta": 0.9,
+                  "c": 0.5,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              }
+            ]
+          },
+          {
+            "backend": "hybrid",
+            "order": [
+              "hapa",
+              "ai2hapa"
+            ],
+            "methods": [
+              {
+                "method": "hapa",
+                "original_method": "hapa",
+                "algorithm": "hapa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 0.3,
+                  "gamma_tau": 2.0,
+                  "beta": 0.9,
+                  "c": 0.5,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              },
+              {
+                "method": "ai2hapa",
+                "original_method": "ai2hapa",
+                "algorithm": "ai2hapa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 1.0,
+                  "gamma_tau": 2.0,
+                  "beta": 0.95,
+                  "c": 8.0,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              }
+            ]
+          },
+          {
+            "backend": "adaptive",
+            "order": [
+              "adaptive_fsps_nls"
+            ],
+            "methods": [
+              {
+                "method": "adaptive",
+                "original_method": "adaptive_fsps_nls",
+                "algorithm": "run_adaptive_sharpe",
+                "config": {
+                  "beta": 1.6,
+                  "chi": 1.1,
+                  "q": 0.999,
+                  "gamma0": 1.0,
+                  "epsilon": 1e-08,
+                  "mu": 0.005,
+                  "eta": 1.15,
+                  "c": 0.0001,
+                  "T": 5,
+                  "ell": 100,
+                  "t": 250,
+                  "s": 0.01,
+                  "max_iter": 500,
+                  "time_limit": 120.0,
+                  "step_tol": 1e-08,
+                  "stop_rule": "relative_step",
+                  "delta_carry_policy": "literal",
+                  "reuse_components": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "4": {
+        "groups": [
+          {
+            "backend": "hybrid",
+            "order": [
+              "ai2hapa",
+              "ai2hapa_no_momentum",
+              "ai2hapa_fixed_gap"
+            ],
+            "methods": [
+              {
+                "method": "ai2hapa",
+                "original_method": "ai2hapa",
+                "algorithm": "ai2hapa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 1.0,
+                  "gamma_tau": 2.0,
+                  "beta": 0.95,
+                  "c": 8.0,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              },
+              {
+                "method": "no_inertia",
+                "original_method": "ai2hapa_no_momentum",
+                "algorithm": "ai2hapa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 1.0,
+                  "gamma_tau": 2.0,
+                  "beta": 0.0,
+                  "c": 8.0,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              },
+              {
+                "method": "fixed_gap",
+                "original_method": "ai2hapa_fixed_gap",
+                "algorithm": "ai2hapa",
+                "config": {
+                  "time_limit": 120.0,
+                  "max_iter": 500,
+                  "step_tol": 1e-08,
+                  "gap_target": 1e-08,
+                  "epsilon0": 0.1,
+                  "epsilon": 1e-06,
+                  "eta": 0.0001,
+                  "gamma_epsilon": 4.0,
+                  "tau": 0.3,
+                  "tau_min": 1.0,
+                  "gamma_tau": 2.0,
+                  "beta": 0.95,
+                  "c": 0.0,
+                  "pgsa_alpha": 0.5,
+                  "pgsa_beta": 0.5,
+                  "pgsa_epsilon": 0.001,
+                  "enhanced_stepsize": 0.5,
+                  "enhanced_epsilon_active": 1e-08,
+                  "max_inertia_scans": 100,
+                  "max_tau_backtracks": 100,
+                  "oracle_options": {
+                    "backend": "pairwise",
+                    "max_iter": 100000,
+                    "inner_seconds": 120.0,
+                    "vertex_candidates": true
+                  },
+                  "reuse_components": true,
+                  "relative_gap_guard": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

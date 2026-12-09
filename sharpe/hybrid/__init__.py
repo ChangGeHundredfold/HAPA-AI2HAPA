@@ -1,0 +1,1 @@
+"""Isolated owned implementation branch."""

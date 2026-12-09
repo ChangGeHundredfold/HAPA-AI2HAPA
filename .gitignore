@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv/
+venv/
+results/
+quick_results/
+*.npz
+*.npy
+*.mat
+*.log
+.DS_Store
